@@ -1,0 +1,6 @@
+Hello Python Programming.
+Python is an easy programming language.
+I am learning file handling.
+Python is useful for beginners.
+Welcome to Python Programming.
+12345
